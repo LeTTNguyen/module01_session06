@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 20px;
+}
+.component{
+    width: 600px;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.title {
+    border-left: 5px solid orangered;
+    padding-left: 10px;
+}
+
+.image1 img{
+    margin-top: 20px;
+    width: 600px;
+    height: 400px;
+}
+.image1 p{
+    color: rgb(146, 141, 141);
+    font-size: 20px;
+    margin: 10px;
+}
+.content{
+    border-top: 2px solid rgb(207, 199, 199);
+    font-weight: bold;
+    font-size: 25px;
+    padding: 10px;
+}
+.image2{
+    position: relative;
+}
+.image2 img{
+    width: 600px;
+    height: 700px;
+    margin-top: 20px;
+}
+.image2 .title-in-img{
+    color: aliceblue;
+    width: 100%;
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    color: aliceblue;
+    display: block;
+    align-items: center;
+    padding: 10px;;
+    font-size: 50px;
+}
+.image2 .overlay{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,1),rgba(0,0,0,0));
+}
+.accordion {
+    width: 40%;
+}
+.accordion-item{
+    border: 1px solid #ccc;
+}
+.accordion-header{
+    padding: 10px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.accordion-body{
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4 ease;
+}
+.accordion-item input{
+    display: none;
+}
+.accordion-header i{
+    transition: transform 0.4 ease;
+}
+.accordion-item input:checked + .accordion-header{
+    background: rgb(195, 207, 236);
+    color: blue;
+}
+.accordion-item input:checked + .accordion-header i{
+    transform: rotate(180deg);
+}
+.accordion-item input:checked ~ .accordion-body{
+    max-height: 300px ;
+    padding: 15px 15px;
+}
+.component3 {
+    width: 600px;
+    background-color: rgb(242, 232, 232);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+    margin: 30px 0;
+}
+.component3 img{
+    width: 40%;
+    
+}
+.component3 .component3-content {
+    position: relative;
+}
+.component3 .component3-content ul {
+    position: absolute;
+    top: -63px;
+    left: 18px;
+}
+.component3 .component3-content .home-share-view{
+    color: grey;
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.component3 .component3-content .home-share-view a{
+    text-decoration: none;
+}
